@@ -43,3 +43,25 @@ code
 storage @ 
 c7 
 runvmctx 
+
+
+// Test #2. Send wrong sequence number. 
+
+<b 166 32 u, b> storage !
+
+<b 165 32 u, b> <s message !
+
+message @ 
+recv_external 
+code 
+storage @ 
+c7 
+runvmctx
+
+variable exit_code 
+
+drop 
+exit_code ! 
+."Exit code " exit_code @ . cr 
+
+exit_code @ 33 - abort"Test #2 Not passed"
