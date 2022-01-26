@@ -24,4 +24,4 @@ EXPOSE 8080
 RUN pip3 install web.py==0.40
 COPY . /astonished
 WORKDIR /astonished
-CMD python3 main.py 8080 "/liteclient-build/lite-client/lite-client -C /liteclient-build/global.config.json" "/liteclient-build/crypto/fift -I/ton/crypto/fift/lib/ -i" "0QDiU3ujGW5bQboEzcU172Avke54NkaX13pbrQK96uQCrfTj"
+CMD python3 main.py 8080 "/liteclient-build/lite-client/lite-client -C /liteclient-build/global.config.json" "/liteclient-build/crypto/fift -I/ton/crypto/fift/lib/ -i" "EQDiU3ujGW5bQboEzcU172Avke54NkaX13pbrQK96uQCrRKs"
